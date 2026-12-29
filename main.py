@@ -4,6 +4,7 @@ conn = sqlite3.connect("movie.db")
 cur = conn.cursor()
 
 movies = cur.execute("SELECT * FROM movies").fetchall()
+conn.execute("SELECT * FROM movies")
 
 def find_all(a: list, b: str, start=0):
     for item in a:

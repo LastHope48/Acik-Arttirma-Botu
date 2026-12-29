@@ -1,2 +1,0 @@
-TOKEN = ''
-DATABASE = 'data.db'
